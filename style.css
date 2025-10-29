@@ -1,0 +1,36 @@
+/* Reset básico */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex; 
+  flex-direction: column; /* padrão: empilhadas (mobile-first) */
+}
+
+/* Estilo das caixas */
+.box {
+  height: 200px; 
+   color: white; /*Cor do texto dentro das divs*/
+  font-size: 24px; /*Tamanho da fonte do texto dentro das divs*/
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+}
+
+/* Cores diferentes */
+.box1 { background-color: rgb(72, 0, 127); }
+.box2 { background-color: rgb(120, 36, 203); }
+.box3 { background-color: rgb(206, 142, 255); }
+
+/* A partir de 801px: lado a lado */
+@media (min-width: 801px) {
+  .container {
+    flex-direction: row; /* coloca lado a lado */
+  }
+
+  .box {
+    width: 33.33%; /* cada caixa ocupa 1/3 da largura */
+  }
+}
